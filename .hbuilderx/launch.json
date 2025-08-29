@@ -1,0 +1,21 @@
+{
+    "version" : "1.0",
+    "configurations" : [
+        {
+            "app" : {
+                "launchtype" : "remote"
+            },
+            "default" : {
+                "launchtype" : "local"
+            },
+            "provider" : "aliyun",
+            "type" : "uniCloud"
+        },
+        {
+            "customPlaygroundType" : "device",
+            "packageName" : "com.qumei.mm",
+            "playground" : "custom",
+            "type" : "uni-app:app-android"
+        }
+    ]
+}
